@@ -21,10 +21,24 @@ Pada game ini akan diimplementasikan fitur-fitur berikut:
 
 ### 2.1 Target System Requirements
 ### 2.2 Tools Used
+|Users            |Tool                          |Use                         |
+|----------------|-------------------------------|-----------------------------|
+|prog|Java SDK            |jdk_v1.8.0_291 and jre_v1.8.0_291-b10            |
+|prog          |Android SDK            |Android API Level 30            |
+|prog          |Unity|2018.3.3f1|
+|prog          |Firebase SDK|Firebase Unity SDK|
 ### 2.3 Engines & Middleware
 ### 2.4 File Format
+|File type            |Extension                          |Description                         |
+|----------------|-------------------------------|-----------------------------|
+|Assets          |.png            |Image used in game|
+|Scripts          |Android SDK         |Android API Level 30|
 ### 2.5 Technical Code
 #### 2.5.1 Technical Specification
+|Type            |Description                          
+|----------------|-------------------------------
+|Platform           |Android Mobile            
+|Programming language          |C# 
 
 ## 3. Tecnical Feature
 ### 3.1 Fitur A
