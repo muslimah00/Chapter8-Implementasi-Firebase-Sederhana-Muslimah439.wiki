@@ -69,13 +69,25 @@ Private property, level tidak dapat diubah oleh kelas lain.
 
 ## 4. Technical Design
 ### 4.1 Class Diagram
-
+![Class Diagram](https://github.com/muslimah00/Chapter8-Implementasi-Firebase-Sederhana-Muslimah439/blob/main/image%20wiki/class%20diagram.png)
 ### 4.2 Activity Diagram
-
+![Activity Diagram](https://github.com/muslimah00/Chapter8-Implementasi-Firebase-Sederhana-Muslimah439/blob/main/image%20wiki/activity%20diagramm.png)
 ## 5. Administrative Data
 ### 5.1 Server
+|Item|Value|
+|----|----|
+|Host IP| |
+|Domain name| |
 ### 5.2 Database
+|Item|Value|
+|----|----|
+|Host IP||
+|Domain name| |
 ### 5.3 Other
+|Item|Value|
+|----|----|
+|Project Name|DILo - Incremental Game|
+|Package name|com.dilo.incrementalgame |
 
 ## 6. Reusable Codes
 ### 6.1 Modul A
