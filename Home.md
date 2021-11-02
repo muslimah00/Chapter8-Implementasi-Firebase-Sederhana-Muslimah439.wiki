@@ -71,7 +71,7 @@ Private property, level tidak dapat diubah oleh kelas lain.
 ### 4.1 Class Diagram
 ![Class Diagram](https://github.com/muslimah00/Chapter8-Implementasi-Firebase-Sederhana-Muslimah439/blob/main/image%20wiki/class%20diagram.png)
 ### 4.2 Activity Diagram
-![Activity Diagram](https://github.com/muslimah00/Chapter8-Implementasi-Firebase-Sederhana-Muslimah439/blob/main/image%20wiki/class%20diagram%20-%20revisi.png)
+![Activity Diagram](https://github.com/muslimah00/Chapter8-Implementasi-Firebase-Sederhana-Muslimah439/blob/main/image%20wiki/Activity%20diagram%20-%20revisi%202.png)
 ## 5. Administrative Data
 ### 5.1 Server
 |Item|Value|
